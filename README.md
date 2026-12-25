@@ -10,6 +10,11 @@ This is a tool to help you discuss and explore the relationships you'd like with
 - [Markdown format](docs/markdown-format.md): the import/export file format.
 - [Internationalization](docs/i18n.md): available languages, language detection and adding a translation.
 
+## Related projects
+
+- [Relationship Smorgasbord](https://polymory.github.io/smorgasbord/) ([source](https://github.com/polymory/smorgasbord)): a separate, dependency-free app using the same facet list, which can also compare two profiles.
+- [Kinkburst](https://kinkburst.whip-leipzig.de/) ([source](https://github.com/medienlampe/Kinkburst)): a kink-flavoured fork, to discuss which practices are welcome.
+
 ## Running the project
 
 Requires [Node.js](https://nodejs.org/) 24 (the version CI uses).
